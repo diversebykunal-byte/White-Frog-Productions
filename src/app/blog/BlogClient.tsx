@@ -119,7 +119,7 @@ export default function BlogClient({ articles }: BlogClientProps) {
                       {featured.readingTime}
                     </span>
                   </div>
-                  <Link href={featured.href || `/blog/${featured.slug}`}>
+                  <Link href={featured.href || `/blog/${featured.slug}`} prefetch={false}>
                     <h2 className="font-forum text-2xl sm:text-3xl text-brand-dark leading-snug hover:text-brand-gold transition-colors">
                       {featured.title}
                     </h2>
@@ -134,6 +134,7 @@ export default function BlogClient({ articles }: BlogClientProps) {
                   </span>
                   <Link
                     href={featured.href || `/blog/${featured.slug}`}
+                    prefetch={false}
                     className="inline-flex items-center gap-1.5 font-forum text-xs tracking-widest uppercase text-brand-dark hover:text-brand-gold transition-colors"
                   >
                     Read Guide <ArrowRight className="w-3.5 h-3.5" />
@@ -224,7 +225,7 @@ export default function BlogClient({ articles }: BlogClientProps) {
                   className="group bg-white rounded-xl border border-brand-sand/60 overflow-hidden flex flex-col justify-between hover:border-brand-dark/30 hover:shadow-md transition-all duration-300"
                 >
                   <div>
-                    <Link href={cardHref} className="block relative h-56 w-full overflow-hidden">
+                    <Link href={cardHref} prefetch={false} className="block relative h-56 w-full overflow-hidden">
                       <BlogCardImage
                         src={cld(article.coverImage, 600)}
                         alt={article.title}
@@ -250,7 +251,7 @@ export default function BlogClient({ articles }: BlogClientProps) {
                         </span>
                       </div>
 
-                      <Link href={cardHref}>
+                      <Link href={cardHref} prefetch={false}>
                         <h3 className="font-forum text-xl text-brand-dark leading-snug group-hover:text-brand-gold transition-colors line-clamp-2">
                           {article.title}
                         </h3>
@@ -266,6 +267,7 @@ export default function BlogClient({ articles }: BlogClientProps) {
                     <span>{article.location || "White Frog Studio"}</span>
                     <Link
                       href={cardHref}
+                      prefetch={false}
                       className="inline-flex items-center gap-1 text-brand-dark group-hover:translate-x-1 transition-transform"
                     >
                       Read <ArrowRight className="w-3 h-3" />

@@ -401,6 +401,7 @@ export default function CorporateArticlePage({ params }: PageProps) {
                   <Link
                     key={idx}
                     href={`/corporate/${rel.slug}`}
+                    prefetch={false}
                     className="group bg-white p-6 rounded-xl border border-brand-sand hover:border-brand-gold/60 transition-all shadow-xs space-y-2"
                   >
                     <span className="text-[11px] font-forum tracking-widest uppercase text-brand-gold block">

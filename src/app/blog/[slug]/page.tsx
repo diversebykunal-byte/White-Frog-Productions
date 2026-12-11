@@ -627,7 +627,7 @@ export default function ArticlePage({ params }: PageProps) {
                   className="group bg-white rounded-xl border border-brand-sand/60 overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow"
                 >
                   <div>
-                    <Link href={`/blog/${rel.slug}`} className="block relative h-48 w-full overflow-hidden">
+                    <Link href={`/blog/${rel.slug}`} prefetch={false} className="block relative h-48 w-full overflow-hidden">
                       <Image
                         src={cld(rel.coverImage, 600)}
                         alt={rel.title}
@@ -645,7 +645,7 @@ export default function ArticlePage({ params }: PageProps) {
                       <p className="text-[11px] tracking-wider uppercase text-brand-muted font-forum">
                         {rel.readingTime}
                       </p>
-                      <Link href={`/blog/${rel.slug}`}>
+                      <Link href={`/blog/${rel.slug}`} prefetch={false}>
                         <h3 className="font-forum text-lg text-brand-dark leading-snug group-hover:text-brand-gold transition-colors line-clamp-2">
                           {rel.title}
                         </h3>
@@ -655,6 +655,7 @@ export default function ArticlePage({ params }: PageProps) {
                   <div className="p-6 pt-0 flex justify-end">
                     <Link
                       href={`/blog/${rel.slug}`}
+                      prefetch={false}
                       className="inline-flex items-center gap-1 font-forum text-xs tracking-widest uppercase text-brand-dark group-hover:translate-x-1 transition-transform"
                     >
                       Read Guide <ArrowRight className="w-3.5 h-3.5" />

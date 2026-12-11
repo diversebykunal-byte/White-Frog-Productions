@@ -25,34 +25,34 @@ export default function Footer() {
 
         {/* Quick Links */}
         <div className="flex flex-wrap justify-center gap-6 sm:gap-8 font-forum text-sm sm:text-base tracking-widest text-brand-dark/80">
-          <Link href="/gallery" className="hover:text-brand-dark transition-colors">
+          <Link href="/gallery" prefetch={false} className="hover:text-brand-dark transition-colors">
             Gallery
           </Link>
-          <Link href="/portfolio" className="hover:text-brand-dark transition-colors">
+          <Link href="/portfolio" prefetch={false} className="hover:text-brand-dark transition-colors">
             Portfolio
           </Link>
-          <Link href="/films" className="hover:text-brand-dark transition-colors">
+          <Link href="/films" prefetch={false} className="hover:text-brand-dark transition-colors">
             Films
           </Link>
-          <Link href="/music-videos" className="hover:text-brand-dark transition-colors">
+          <Link href="/music-videos" prefetch={false} className="hover:text-brand-dark transition-colors">
             Music Videos
           </Link>
-          <Link href="/corporate" className="hover:text-brand-dark transition-colors">
+          <Link href="/corporate" prefetch={false} className="hover:text-brand-dark transition-colors">
             Corporate
           </Link>
-          <Link href="/blog" className="hover:text-brand-dark transition-colors">
+          <Link href="/blog" prefetch={false} className="hover:text-brand-dark transition-colors">
             Blogs
           </Link>
-          <Link href="/about" className="hover:text-brand-dark transition-colors">
+          <Link href="/about" prefetch={false} className="hover:text-brand-dark transition-colors">
             About
           </Link>
-          <Link href="/experience" className="hover:text-brand-dark transition-colors">
+          <Link href="/experience" prefetch={false} className="hover:text-brand-dark transition-colors">
             Experience
           </Link>
-          <Link href="/faq" className="hover:text-brand-dark transition-colors">
+          <Link href="/faq" prefetch={false} className="hover:text-brand-dark transition-colors">
             FAQ
           </Link>
-          <Link href="/reserve-your-experience" className="hover:text-brand-dark transition-colors">
+          <Link href="/reserve-your-experience" prefetch={false} className="hover:text-brand-dark transition-colors">
             Reserve
           </Link>
         </div>
